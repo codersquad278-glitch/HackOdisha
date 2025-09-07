@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SolarCare Lite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.jpeg">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="assets/logo.jpeg" alt="SolarCare Lite Logo" class="logo">
+            <h1>SolarCare Lite</h1>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="monitoring.html">Monitoring</a>
+            <a href="guide.html">Guide</a>
+            <a href="help.html">Help</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <h2>System Dashboard</h2>
+        
+        <div class="dashboard-widgets">
+            <div class="widget battery-status">
+                <h3>Battery Status</h3>
+                <div class="battery-container">
+                    <div class="battery">
+                        <div class="battery-level" id="battery-level"></div>
+                    </div>
+                    <span id="battery-percentage">0%</span>
+                </div>
+            </div>
+            
+            <div class="widget energy-stats">
+                <div class="energy-generated">
+                    <h3>Energy Generated</h3>
+                    <p class="counter" id="energy-generated">0</p>
+                    <p>kWh today</p>
+                </div>
+                <div class="energy-used">
+                    <h3>Energy Used</h3>
+                    <p class="counter" id="energy-used">0</p>
+                    <p>kWh today</p>
+                </div>
+            </div>
+            
+            <div class="widget environmental-impact">
+                <h3>Environmental Impact</h3>
+                <p>You've saved approximately</p>
+                <p class="impact-value" id="co2-saved">0</p>
+                <p>kg of CO₂ emissions today</p>
+            </div>
+            
+            <div class="widget alerts" id="alerts-box">
+                <h3>System Alerts</h3>
+                <p id="alert-message">No alerts at this time</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SolarCare Lite. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize dashboard with simulated data
+        document.addEventListener('DOMContentLoaded', function() {
+            simulateBatteryStatus();
+            animateEnergyCounters();
+            updateEnvironmentalImpact();
+        });
+    </script>
+</body>
+</html>

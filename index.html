@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolarCare Lite - Reliable Solar Power for Everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.jpeg">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="assets/logo.jpeg" alt="SolarCare Lite Logo" class="logo">
+            <h1>SolarCare Lite</h1>
+        </div>
+        <div class="language-dropdown">
+            <select id="language-selector">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+            </select>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Reliable Solar Power for Everyone</h2>
+            <p>Monitor and manage your solar power system with our simple, easy-to-use interface</p>
+            <button class="cta-button" onclick="scrollToDashboard()">Start Now</button>
+        </div>
+    </section>
+
+    <section class="quick-access">
+        <div class="card" onclick="navigateTo('guide.html')">
+            <img src="assets/solar-panels-installation-1.webp" alt="Installation Guide">
+            <h3>Installation Guide</h3>
+            <p>Step-by-step instructions to set up your system</p>
+        </div>
+        <div class="card" onclick="navigateTo('help.html')">
+            <img src="assets/download.png" alt="How It Works">
+            <h3>How It Works</h3>
+            <p>Learn about our monitoring system</p>
+        </div>
+        <div class="card">
+            <img src="assets/technician-3936982_960_720.jpg" alt="Contact Support">
+            <h3>Contact Support</h3>
+            <p>Get help from our solar experts</p>
+            <a href="mailto:support@solarcarelite.example.com" class="card-link"></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 SolarCare Lite. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

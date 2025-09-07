@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remote Monitoring - SolarCare Lite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.jpeg">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="assets/logo.jpeg" alt="SolarCare Lite Logo" class="logo">
+            <h1>SolarCare Lite</h1>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="guide.html">Guide</a>
+            <a href="help.html">Help</a>
+        </nav>
+    </header>
+
+    <main class="monitoring">
+        <h2>Remote Monitoring</h2>
+        
+        <div class="status-container">
+            <div class="status-indicator">
+                <div class="status-dot" id="status-dot"></div>
+                <span id="status-text">Connecting...</span>
+            </div>
+            <p class="last-updated">Last updated: <span id="update-time"></span></p>
+        </div>
+        
+        <div class="monitoring-data">
+            <div class="data-card">
+                <h3>Solar Panel Output</h3>
+                <p class="data-value" id="panel-output">0 W</p>
+            </div>
+            <div class="data-card">
+                <h3>Battery Voltage</h3>
+                <p class="data-value" id="battery-voltage">0 V</p>
+            </div>
+            <div class="data-card">
+                <h3>Load Consumption</h3>
+                <p class="data-value" id="load-consumption">0 W</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SolarCare Lite. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize monitoring with simulated data
+        document.addEventListener('DOMContentLoaded', function() {
+            simulateMonitoringData();
+            // Update data every 5 seconds
+            setInterval(simulateMonitoringData, 5000);
+        });
+    </script>
+</body>
+</html>
